@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.119
+Hem Relay helps a volunteer decide where a clothing repair should go.
+
+00:00:05.119 --> 00:00:08.657
+These four original sample tickets are invented.
+
+00:00:08.657 --> 00:00:15.056
+The desk works in a browser, without an account or a connection to an external model.
+
+00:00:15.056 --> 00:00:16.594
+Take the canvas bag.
+
+00:00:16.594 --> 00:00:22.989
+The model connects the stuck slider to zip hardware and shows a labeled example.
+
+00:00:22.989 --> 00:00:27.036
+A suggestion is a starting point for the volunteer.
+
+00:00:27.036 --> 00:00:30.273
+The repair still needs a human decision.
+
+00:00:30.273 --> 00:00:33.035
+The volunteer confirms the station.
+
+00:00:33.035 --> 00:00:37.909
+This ticket can now be handed to the person who handles zips.
+
+00:00:37.909 --> 00:00:39.858
+The tick box is optional.
+
+00:00:39.858 --> 00:00:46.275
+Switching it on teaches this device to recognize the wording on future tickets.
+
+00:00:46.275 --> 00:00:49.327
+The next note mentions a lost umbrella.
+
+00:00:49.327 --> 00:00:52.379
+It does not describe a clothing repair.
+
+00:00:52.379 --> 00:00:55.833
+Here the application asks for manual review.
+
+00:00:55.833 --> 00:01:01.937
+The volunteer can leave the note open and keep it out of the repair handoff.
+
+00:01:01.937 --> 00:01:06.600
+New arrivals can be entered in a batch, one item per line.
+
+00:01:06.600 --> 00:01:11.098
+These examples describe a trouser hem and a torn sleeve.
+
+00:01:11.098 --> 00:01:18.460
+The intake instructions ask for the item and its repair, without names or contact details.
+
+00:01:18.460 --> 00:01:23.555
+The station selector always remains under the volunteer’s control.
+
+00:01:23.555 --> 00:01:26.690
+A confirmed note can be reassigned later.
+
+00:01:26.690 --> 00:01:35.861
+If learning was enabled, the corrected label replaces the earlier example, so earlier mistakes are not counted twice.
+
+00:01:35.861 --> 00:01:39.614
+Filter to confirmed tickets and download the CSV.
+
+00:01:39.614 --> 00:01:45.633
+The sheet includes a ticket number, the description, and the selected station.
+
+00:01:45.633 --> 00:01:52.043
+Unrelated or unresolved notes stay in the browser, off the exported handoff sheet.
+
+00:01:52.043 --> 00:01:57.353
+The classifier starts with forty eight synthetic English repair notes.
+
+00:01:57.353 --> 00:02:01.816
+It compares word and character features to nearby examples.
+
+00:02:01.816 --> 00:02:06.664
+It can miss unusual wording, garment types, or multiple repairs.
+
+00:02:06.664 --> 00:02:12.204
+The development checks do not measure performance in a real repair shop.
